@@ -1,0 +1,436 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ============================================
+   HEADER - BARRE FIXE AVEC NAVIGATION À GAUCHE
+   ============================================ */
+
+/* Conteneur principal du header */
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Partie gauche : logo + navigation */
+.head-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 740px;        /* Largeur FIXE pour que la navigation ne bouge pas */
+    flex-shrink: 0;      /* Empêche de rétrécir */
+}
+
+/* Logo */
+.brand-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Menu de navigation */
+.main-menu {
+    display: flex;
+    gap: 1.4rem;
+    flex-wrap: nowrap;   /* Empêche les liens de passer à la ligne */
+}
+
+.main-menu a {
+    text-decoration: none;
+    color: #2c3e2f;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    white-space: nowrap;  /* Empêche le texte de couper */
+}
+
+.main-menu a:hover {
+    color: #4caf50;
+}
+
+/* Partie droite : titre + icônes */
+.head-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-shrink: 1;      /* Peut se rétrécir si besoin */
+}
+
+/* Conteneur du titre (largeur fixe) */
+.page-title-container {
+    width: 300px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+/* Style du titre */
+.page-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #14532d;
+    font-size: 28px;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;  /* Ajoute "..." si trop long */
+}
+
+/* Conteneur des icônes (profil + panier) */
+.head-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+/* Icônes utilisateur et panier */
+.user-icon, .cart-icon {
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.user-icon:hover, .cart-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Ligne de séparation sous le header */
+hr {
+    border: none;
+    border-top: 2px solid #cbd5c0;
+    width: 100%;
+    margin: 0;
+}
+/**/
+
+.mon_compte {
+    display: flex;
+    width: 100%;
+    position: relative;
+    min-height: calc(100vh - 100px);
+}
+.colonne_gauche {
+    width: 20%;
+    position: sticky;
+    left: 0;
+    top: 100px;
+    height: calc(100vh - 100px);
+    background-color: #E8ECF1;
+    z-index: 90;
+    overflow-y: auto;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+    background-color: #E8ECF1;
+    min-height: 100%;
+}
+.account-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #14532D;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.title-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+.account-menu-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.account-menu-item-column {
+    font-size: 1rem;
+    color: #2c3e2f;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.menu-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+.account-menu-item-column:hover {
+    color: #2E8B57;
+    font-weight: 500;
+    transform: translateX(5px);
+}
+.contenu {
+    width: 80%;
+    padding: 2rem 5% 2rem 2rem;
+    overflow-y: auto;
+    min-height: calc(100vh - 100px);
+}
+
+.welcome-section {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.welcome-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 0.25rem;
+}
+
+.welcome-subtitle {
+    font-size: 1rem;
+    color: #64748B;
+}
+.ligne_3_cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+.info-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #2E8B57;
+}
+.titre_carte {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+}
+
+.nbr_total {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #14532D;
+}
+.derniere-reference {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 0.5rem;
+}
+.derniere-adresse {
+    font-size: 0.9rem;
+    color: #64748B;
+}
+
+.adresse-libelle {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #0F172A;
+    margin-bottom: 0.25rem;
+}
+.adresse-details {
+    font-size: 0.9rem;
+    color: #64748B;
+}
+.card-personnelles {
+    width: 100%;
+}
+.personnelles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.personnelle-item {
+    font-size: 0.95rem;
+    color: #334155;
+}
+.personnelle-label {
+    font-weight: 600;
+    color: #0F172A;
+    margin-right: 0.5rem;
+}
+.modifier-container {
+    display: flex;
+    justify-content: flex-end;
+}
+.modifier-link {
+    display: inline-block;
+    color: #2E8B57;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.modifier-link:hover {
+    color: #1e6b3f;
+    text-decoration: underline;
+}
+
+.commandes-section {
+    background-color: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #2E8B57;
+}
+.commandes-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #2E8B57;
+}
+.commandes-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.titre_table_comm {
+    background-color: #F8FAFC;
+    border-bottom: 2px solid #2E8B57;
+}
+
+.titre_table_comm th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.table-row {
+    border-bottom: 1px solid #E2E8F0;
+}
+.table-row td {
+    padding: 1rem;
+    font-size: 0.95rem;
+    color: #334155;
+}
+.statut-non-livre {
+    color: #EF4444;
+    font-weight: 500;
+}
+
+.statut-livre {
+    color: #10B981;
+    font-weight: 500;
+}
+.btn-modifier-commande {
+    display: inline-block;
+    background-color: #2E8B57;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.btn-modifier-commande:hover {
+    background-color: #1e6b3f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(46, 139, 86, 0.3);
+}
+.two-columns-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+.two-columns-row .card-personnelles {
+    margin: 0;
+    height: fit-content;
+}
+.two-columns-row .commandes-section {
+    margin: 0;
+    height: fit-content;
+}
+
+@media (max-width: 1024px) {
+    .fixed-column {
+        width: 250px;
+    }
+    
+    .scrollable-content {
+        width: calc(100% - 250px);
+    }
+    
+    .cards-row-three {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .two-columns-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-wrapper {
+        flex-direction: column;
+    }
+    
+    .fixed-column {
+        position: relative;
+        width: 100%;
+        top: 0;
+        height: auto;
+        margin-bottom: 1rem;
+    }
+    
+    .account-column {
+        padding: 1.5rem;
+    }
+    
+    .scrollable-content {
+        width: 100%;
+        padding: 1rem;
+    }
+    
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .header-left {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    
+    .header-nav {
+        flex-wrap: wrap;
+    }
+    
+    .cards-row-three {
+        grid-template-columns: 1fr;
+    }
+    
+    .personnelles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .welcome-title {
+        font-size: 2rem;
+    }
+    
+    .commandes-table {
+        display: block;
+        overflow-x: auto;
+    }
+}

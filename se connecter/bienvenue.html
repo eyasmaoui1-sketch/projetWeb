@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BioBladi - Connexion</title>
+    <link rel="stylesheet" href="bienvenue.css" />
+    <link rel="icon" href="image/logo.jpg" />
+    <link rel="stylesheet" href="../code footer.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      hr {
+        color: #14532d;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f3f5f8;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-left">
+        <img src="image/logo.jpg" alt="logo" id="logo" />
+        <p
+          style="
+            font-family: 'Times New Roman', Times;
+            color: #14532d;
+            font-size: 40px;
+          "
+        >
+          <strong>Connexion</strong>
+        </p>
+        <nav class="header-nav">
+          <a href="../index/index.html" class="nav-link">Accueil</a>
+          <a href="../fruits et légumes/fruits et légumes.html" class="nav-link"
+            >Marché</a
+          >
+          <a href="../Epicerie bio/epicerie bio.html" class="nav-link"
+            >Epicerie</a
+          >
+          <a href="../se connecter/bienvenue.html" class="nav-link"
+            >Connexion</a
+          >
+          <a href="../about us/about us.html" class="nav-link">About US</a>
+          <a href="../contact us/contact us.html" class="nav-link"
+            >Contact US</a
+          >
+        </nav>
+      </div>
+      <div class="header-right">
+        <a href="../compte/compte.html"
+          ><img
+            src="image/person-svgrepo-com.svg"
+            alt="profile"
+            class="header-profile"
+        /></a>
+        <a href="../mon panier/panier.html"
+          ><img
+            src="image/cart-2-svgrepo-com.svg"
+            alt="cart"
+            class="header-cart"
+        /></a>
+      </div>
+    </div>
+    <hr />
+    <div class="login-container">
+      <div class="login-card">
+        <h1 class="login-title">Bienvenue sur BioBladi</h1>
+        <p class="login-subtitle">Connectez-vous pour continuer</p>
+        <div class="user-type">
+          <button class="type-btn client-btn">
+            <img
+              src="image/person-line-drawing-svgrepo-com (1).svg"
+              alt="client"
+              class="btn-icon"
+            />
+            Client
+          </button>
+          <button class="type-btn agriculteur-btn">
+            <img
+              src="image/tractor-svgrepo-com.svg"
+              alt="agriculteur"
+              class="btn-icon"
+            />
+            Agriculteur
+          </button>
+        </div>
+        <form>
+          <div class="form-group">
+            <label for="email" class="form-label">EMAIL</label>
+            <input
+              type="email"
+              id="email"
+              class="form-input"
+              value="demo@biobladi.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password" class="form-label">MOT DE PASSE</label>
+            <input
+              type="password"
+              id="password"
+              class="form-input"
+              value="......"
+            />
+          </div>
+
+          <button type="submit" class="login-btn">Se connecter</button>
+        </form>
+        <p class="signup-link">
+          Pas de compte encore ?
+          <a href="../inscription/inscription.html" class="signup-link"
+            >s'inscrire</a
+          >
+        </p>
+      </div>
+    </div>
+  </body>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="image/logo.jpg" class="logo" alt="BioBladi logo" />
+        <span style="color: white; font-weight: bold"
+          >BioBladi — Du champ à votre assiette, produits locaux et bio
+        </span>
+      </div>
+      <div class="footer-links">
+        <h4>Liens utiles</h4>
+        <a href="../about us/about us.html">About Us</a>
+        <a href="../fruits et légumes/fruits et légumes.html">Marché</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contactez-nous</h4>
+        <p>
+          <img
+            src="image/phone-svgrepo-com (1).svg"
+            alt="Téléphone"
+            class="footer-icon"
+          />
+          +216 12 345 678
+        </p>
+        <p>
+          <img
+            src="image/mail-check-svgrepo-com.svg"
+            alt="Email"
+            class="footer-icon"
+          />
+          contact@biobladi.tn
+        </p>
+        <p>
+          <img
+            src="image/location-svgrepo-com.svg"
+            alt="Adresse"
+            class="footer-icon"
+          />
+          Tunis, Tunisie
+        </p>
+        <p>
+          <img
+            src="image/time-svgrepo-com.svg"
+            alt="Horaires"
+            class="footer-icon"
+          />
+          Lun-Ven: 8h - 18h
+        </p>
+      </div>
+      <div class="footer-social">
+        <h4>Suivez-nous</h4>
+        <a href="#"
+          ><img
+            src="image/facebook-svgrepo-com (1).svg"
+            alt="Facebook"
+            class="social-icon"
+        /></a>
+        <a href="#"
+          ><img
+            src="image/instagram-167-svgrepo-com.svg"
+            alt="Instagram"
+            class="social-icon"
+        /></a>
+        <a href="#"
+          ><img
+            src="image/linkedin-svgrepo-com (1).svg"
+            alt="LinkedIn"
+            class="social-icon"
+        /></a>
+      </div>
+      <p class="footer-copy">
+        © 2025 BioBladi — Tous droits réservés — Fièrement tunisien 🇹🇳
+      </p>
+    </div>
+  </footer>
+
+
+  <script>
+    // Récupération des éléments
+    const clientBtn = document.querySelector('.client-btn');
+    const agriculteurBtn = document.querySelector('.agriculteur-btn');
+    const loginForm = document.querySelector('form');
+    let userType = null;
+
+    // Gestion du choix du type d'utilisateur
+    clientBtn.addEventListener('click', function() {
+        userType = 'client';
+        clientBtn.style.backgroundColor = '#2E8B57';
+        clientBtn.style.color = 'white';
+        agriculteurBtn.style.backgroundColor = 'white';
+        agriculteurBtn.style.color = '#2E8B57';
+        
+        // Changer la couleur des icônes
+        const clientIcon = clientBtn.querySelector('.btn-icon');
+        const agriculteurIcon = agriculteurBtn.querySelector('.btn-icon');
+        clientIcon.style.filter = 'brightness(0) invert(1)';
+        agriculteurIcon.style.filter = 'none';
+    });
+
+    agriculteurBtn.addEventListener('click', function() {
+        userType = 'agriculteur';
+        agriculteurBtn.style.backgroundColor = '#2E8B57';
+        agriculteurBtn.style.color = 'white';
+        clientBtn.style.backgroundColor = 'white';
+        clientBtn.style.color = '#2E8B57';
+        
+        // Changer la couleur des icônes
+        const clientIcon = clientBtn.querySelector('.btn-icon');
+        const agriculteurIcon = agriculteurBtn.querySelector('.btn-icon');
+        agriculteurIcon.style.filter = 'brightness(0) invert(1)';
+        clientIcon.style.filter = 'none';
+    });
+
+    // Gestion de la soumission du formulaire
+    loginForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const email = document.getElementById('email').value;
+        const password = document.getElementById('password').value;
+        
+        if (!userType) {
+            alert('Veuillez choisir le type de compte (Client ou Agriculteur)');
+            return;
+        }
+        
+        if (!email || !password) {
+            alert('Veuillez remplir tous les champs');
+            return;
+        }
+        
+        // Récupérer les utilisateurs enregistrés
+        const users = JSON.parse(localStorage.getItem('biobladi_users')) || [];
+        
+        // Chercher l'utilisateur
+        const user = users.find(u => u.email === email && u.password === password && u.type === userType);
+        
+        if (user) {
+            // Stocker la session
+            const session = {
+                email: user.email,
+                nom: user.nom,
+                prenom: user.prenom,
+                type: user.type,
+                telephone: user.telephone,
+                adresse: user.adresse,
+                ferme: user.ferme,
+                typeProduction: user.typeProduction,
+                loginTime: new Date().toISOString()
+            };
+            
+            localStorage.setItem('biobladi_session', JSON.stringify(session));
+            
+            // Redirection selon le type
+            if (userType === 'client') {
+                window.location.href = '../compte/compte.html';
+            } else if (userType === 'agriculteur') {
+                window.location.href = '../agriculteur/agriculteur.html';
+            }
+        } else {
+            alert('Email ou mot de passe incorrect, ou type de compte invalide');
+        }
+    });
+</script>
+</html>
